@@ -1,0 +1,1 @@
+Before submitting, run the program in a read-only sandbox exactly as the grader does and fix every failure it shows.
